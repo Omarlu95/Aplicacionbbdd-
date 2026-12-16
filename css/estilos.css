@@ -1,0 +1,43 @@
+:root{--tinta:#17323a;--lado:#104b52;--fondo:#eef3f2;--panel:#fff;--borde:#d3dfdd;--acento:#f2b134;--peligro:#b3362d;--ok:#22744d}
+*{box-sizing:border-box}
+body{margin:0;display:flex;min-height:100vh;font:15px/1.5 "Segoe UI",system-ui,sans-serif;background:var(--fondo);color:var(--tinta)}
+aside{width:230px;flex:none;background:var(--lado);color:#fff;padding:20px 12px}
+h1{font-size:18px;margin:0 8px 24px}
+nav button{display:block;width:100%;text-align:left;background:none;color:#fff;margin-bottom:4px}
+nav button.activo{background:var(--acento);color:var(--tinta);font-weight:600}
+main{flex:1;min-width:0;padding:28px}
+h2{margin:0 0 18px;font-size:26px}
+button,input,select{font:inherit;border-radius:8px;padding:9px 13px}
+button{border:0;cursor:pointer;background:var(--lado);color:#fff}
+button.sec{background:var(--borde);color:var(--tinta)}
+button.peligro{background:var(--peligro)}
+:focus-visible{outline:3px solid var(--acento);outline-offset:1px}
+input,select{width:100%;border:1px solid var(--borde);background:#fff;color:inherit}
+.barra{display:flex;gap:12px;margin-bottom:14px}
+.barra button{white-space:nowrap}
+.tabla{overflow-x:auto;background:var(--panel);border:1px solid var(--borde);border-radius:12px}
+table{width:100%;border-collapse:collapse}
+th,td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--borde);white-space:nowrap}
+th{background:#e2ecea}
+td button{padding:5px 9px;margin-right:4px}
+.vacio{padding:24px;text-align:center}
+.cifras{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-bottom:26px}
+.cifra{background:var(--panel);border:1px solid var(--borde);border-top:4px solid var(--acento);border-radius:12px;padding:16px}
+.cifra strong{display:block;font-size:28px}
+dialog{width:min(460px,94vw);border:0;border-radius:14px;padding:24px;color:var(--tinta)}
+dialog::backdrop{background:#0d2a30aa}
+label{display:block;margin-bottom:12px;font-weight:600}
+label input,label select{margin-top:4px;font-weight:400}
+.error{color:var(--peligro);min-height:1.5em}
+.acciones{display:flex;justify-content:flex-end;gap:10px}
+#aviso{position:fixed;right:18px;bottom:18px;max-width:90vw;padding:12px 18px;border-radius:10px;color:#fff;display:none}
+#aviso.ok{display:block;background:var(--ok)}
+#aviso.mal{display:block;background:var(--peligro)}
+@media(max-width:760px){
+  body{display:block}
+  aside{width:auto;padding:12px}
+  h1{margin-bottom:10px}
+  nav{display:flex;gap:4px;overflow-x:auto}
+  nav button{width:auto;white-space:nowrap}
+  main{padding:16px}
+}
